@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Accessibility</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+<header>
+    <h1>Accessibility</h1>
+
+    <!-- Main navigation menu -->
+    <nav>
+        <ul class="nav-menu">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="code-editor.html">Code Editor</a></li>
+            <li><a href="html-semantic.html">HTML Semantic</a></li>
+            <li><a href="html-tables-forms.html">Tables & Forms</a></li>
+            <li><a href="css-layout.html">CSS Layout</a></li>
+            <li><a href="accessibility.html" class="active">Accessibility</a></li>
+            <li><a href="validation.html">Validation</a></li>
+            <li><a href="ethics.html">Ethics</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- Main content area -->
+<main class="content-container">
+    <section class="content-card" aria-labelledby="acc-title">
+        <h2 id="acc-title">Accessible Design Basics</h2>
+
+        <!-- Introductory paragraph -->
+        <p>
+            Accessibility means designing websites so everyone can use them — including people who rely on
+            screen readers, keyboard navigation, or high-contrast displays. This page contains practical
+            tips and resources to improve accessibility in your projects.
+        </p>
+
+        <!-- Embedded instructional video -->
+        <h3>Helpful YouTube Video</h3>
+        <div class="video-container">
+            <iframe
+                src="https://www.youtube.com/embed/2oiBKSjOOFE"
+                title="Web Accessibility Tutorial"
+                allowfullscreen
+                aria-label="Accessibility tutorial video">
+            </iframe>
+        </div>
+
+        <p>
+            This video provides an introduction to web accessibility principles, explaining
+            why accessibility matters and how basic HTML and design practices can help
+            ensure websites are usable for everyone, including users with disabilities.
+        </p>
+
+        <!-- List of practical accessibility tips -->
+        <h3>Practical Tips</h3>
+        <ul>
+            <li>Always provide meaningful <code>alt</code> text for images.</li>
+            <li>Use semantic HTML elements such as <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, and <code>&lt;main&gt;</code>.</li>
+            <li>Ensure keyboard navigation is logical and visible.</li>
+            <li>Use sufficient color contrast for readability.</li>
+            <li>Label form controls clearly and use ARIA only when needed.</li>
+        </ul>
+
+        <!-- Accessibility tools section -->
+        <h3>Quick Accessibility Check</h3>
+        <p class="meta">
+            Use tools such as WAVE, Lighthouse, and W3C documentation to evaluate accessibility.
+        </p>
+
+        <p>
+            Example tools:
+            <a href="https://wave.webaim.org/" target="_blank" rel="noopener" class="hover-link">
+                WAVE Accessibility Checker
+            </a> |
+            <a href="https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA"
+               target="_blank" rel="noopener" class="hover-link">
+                MDN ARIA
+            </a>
+        </p>
+    </section>
+</main>
+
+<!-- Footer section -->
+<footer>
+    <p>&copy; 2025 Carlos</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,150 @@
+/* Global reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body styles */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  background: #f5f5f5;
+  color: #222;
+}
+
+/* Header */
+header {
+  width: 100%;
+  background: #2c3e50;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+.nav-menu {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 15px;
+}
+
+.nav-menu li {
+  margin: 8px 12px;
+}
+
+.nav-menu a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.nav-menu a:hover {
+  color: #f1c40f;
+}
+
+/* Active link styling */
+.active {
+  color: #f1c40f !important;
+}
+
+/* Home page card */
+.home-container {
+  display: flex;
+  justify-content: center;
+  padding: 40px 15px;
+}
+
+.intro-card {
+  background: white;
+  padding: 25px;
+  width: 90%;
+  max-width: 600px;
+  text-align: center;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.profile-img {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  margin-bottom: 15px;
+}
+
+/* Extra content styling for all pages */
+.content-container {
+  display: flex;
+  justify-content: center;
+  padding: 40px 15px;
+}
+
+.content-card {
+  background: white;
+  padding: 25px;
+  width: 90%;
+  max-width: 800px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.content-card h2,
+.content-card h3 {
+  margin-bottom: 15px;
+}
+
+/* Responsive video container */
+.video-container {
+  position: relative;
+  width: 100%;
+  padding-bottom: 56.25%;
+  height: 0;
+  margin-bottom: 20px;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.video-container iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+/* Hover link */
+.hover-link {
+  color: #2c3e50;
+  font-weight: bold;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.hover-link:hover {
+  color: #f39c12;
+}
+
+/* Footer */
+footer {
+  width: 100%;
+  margin-top: 40px;
+  padding: 20px;
+  text-align: center;
+  background: #2c3e50;
+  color: white;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 600px) {
+  .nav-menu {
+    flex-direction: column;
+  }
+
+  .nav-menu li {
+    margin: 10px 0;
+  }
+}
